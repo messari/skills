@@ -8,7 +8,7 @@ Point your agent at the appropriate skill file depending on the client you are u
 
 - [Claude / Claude Code](./SKILL.md)
 - [Claude (1-click install)](./claude/messari.skill)
-- [OpenClaw](./openclaw/SKILL.md)
+- [OpenClaw](./openclaw-skill/SKILL.md)
 - Codex (Coming soon)
 
 Point your agent at [`SKILL.md`](./SKILL.md) 
@@ -22,7 +22,7 @@ A self-contained skill file that includes all endpoints, authentication, routing
 
 ### [`openclaw-skill/`](./openclaw-skill/)
 
-An skill that wraps Messari's REST API directly. Provides endpoint routing, authentication, and API reference documentation for standard HTTP requests.
+A skill that wraps Messari's REST API directly. Provides endpoint routing, authentication, and API reference documentation for standard HTTP requests.
 
 ## Set up your client
 
